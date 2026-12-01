@@ -1,0 +1,17 @@
+
+employee_id,name,age,gender,department,designation,salary,experience
+101,Rahul,25,Male,IT,Python Developer,55000,2
+102,Priya,28,Female,HR,HR Executive,42000,3
+103,Akhil,30,Male,IT,Data Analyst,65000,5
+104,Sneha,26,Female,Finance,Accountant,48000,3
+105,Kiran,32,Male,IT,Software Engineer,75000,7
+106,Divya,27,Female,HR,HR Manager,60000,5
+107,Arjun,29,Male,Finance,Financial Analyst,58000,4
+108,Meena,24,Female,IT,Web Developer,45000,1
+109,Varun,35,Male,Sales,Sales Manager,80000,9
+110,Anusha,31,Female,Sales,Sales Executive,52000,6
+111,Rohit,28,Male,IT,Backend Developer,70000,4
+112,Kavya,26,Female,Finance,Finance Executive,50000,3
+113,Suresh,33,Male,IT,Data Engineer,90000,8
+114,Neha,29,Female,HR,Recruiter,46000,4
+115,Manoj,30,Male,Sales,Sales Executive,62000,5
